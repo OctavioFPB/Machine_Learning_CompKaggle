@@ -1,4 +1,4 @@
-# Trabalho Prático — Desafio Kaggle (Machine Learning 269922)
+# 🤖 Trabalho Prático Machine Learning — Desafio Kaggle
 
 * **Instituição:** Universidade de Passo Fundo (UPF)
 * **Professor:** Diego Inácio Patricio
@@ -6,7 +6,7 @@
 * **Desafio Kaggle:** [Ghouls, Goblins, and Ghosts... Boo!](https://www.kaggle.com/competitions/ghouls-goblins-and-ghosts-boo)
 * **Repositório:** https://github.com/OctavioFPB/Machine_Learning_CompKaggle
 
-## Conteúdo da Entrega
+## ✅ Conteúdo da Entrega
 
 * `ML_Kaggle_Jaeger_Bortoluzzi.ipynb` — Notebook completo (EDA, preparação sem vazamento, protocolo único + baseline, 3 tentativas com busca de hiperparâmetros e comparação crítica).
 * `submissions/` — Arquivos CSV prontos para envio no Kaggle (*Late Submission*):
@@ -15,7 +15,7 @@
   * `sub_tentativa3_mlp.csv` (`MLPClassifier`)
 * `requirements.txt` — Dependências Python.
 
-## Como Reproduzir os Resultados
+## ⚙️ Como Reproduzir os Resultados
 
 1. **Instale as dependências:**
    ```bash
